@@ -7,82 +7,15 @@
   
 </p> 
 
-<p align="left">  
-I have over 30 years of experience in the Information Technology field.<br> I have extensive experience as a systems analyst, programmer, information systems consultant, Machine Learning engineer and data analyst, working in development. CID: M24-6; M21-5
-<br>
-</p>
+![emProducao](img/emProducao.png)
 
-<p align="left">
-🧠 <b>AI | Machine Learning</b><br>
-<ul>
-      <li>
-        <a href="https://github.com/vicssb/machine-learning-specialist-training">Machine Learning Specialist Training</a>
-      </li>
-      <li>
-        <a href="https://github.com/vicssb/N8N---RAG-AI-Agent" alt="N8N RAG-AI-Agent" target="_blank">N8N RAG-AI-Agent</a>
-      </li>
-      <li>
-        <a href="https://github.com/vicssb/lab_asset_forecast" alt="Lab_asset_forecast" target="_blank">Lab_asset_forecast</a>
-      </li>
-      <li>
-        <a href="https://github.com/vicssb/chatbot-gemini-api" alt="Chatbot-gemini-api" target="_blank">Chatbot-gemini-api</a>
-      </li>
-      <li>
-        <a href="https://github.com/vicssb/sistema-eleicao-quarkus" alt="sistema-eleicao-quarkus" target="_blank">Sistema eleitoral Quarkus</a>
-      </li>
-      
-  </ul>
-  🦄 <b>Informatics</b><br>
-  <ul>
-<li>
-  Operating Systems:
-  Linux, Microsoft Windows 10, Microsoft Windows 7, Unix, Windows Server 2008 
-</li>
-<li>
-  Software:
-   Adobe Photoshop CorelDRAW Microsoft Access Microsoft Excel Microsoft Office Microsoft PowerPoint Microsoft Visio Microsoft Word 
-</li>
-<li>
-  Computer:
-    Network - Linux 
- </li>
-<li>
-Database:
- Microsoft SQL Server, MySQL, Oracle 9i - DBA, PostgreSQL, Data Mining, Data Modeling Multidimensional, Data Modeling Object Oriented, Database Modeling and Administration 
-</li>
-<li>
-Internet:
- Configuration and Use of E-mail - Design for Internet - Internet Access Configuration - Internet Systems Development - Internet Diagramming - Navigation and Search 
-</li>
-<li>
-Programming:
- Microsoft Visual Studio MVC - Model View Controller, Back-end Programming ASP Active Server Pages, Programming ASPX .NET, Programming Assembly, Programming C, Programming C#, Programming C++, Programming CSS3, Programming Delphi, Programming Flash, Programming HTML5, Programming in Java, Programming in JavaScript, Programming in JQuery, Programming in Json, Programming in MATLAB, Programming in Microsoft SQL, Programming in Microsoft .NET, Platform Programming in VBScript, Programming in Visual Basic Front-end and Programming Object Oriented Programming 
-</li>
-</ul>
-💌 <b>Personal Characteristics Management</b>
-<ul>
-<li>
-Skills:
- Results Tracking Ability to Motivate Teams, Ability to Solve Problems, Management Focused on Results and Leadership Organizational Vision 
-</li>
-<li>
-Personal Skills:
- Self-taught, Ambition, Ability to Integrate People, Ability to Motivate Organization, Ability Creativity, Dynamism, Efficiency, Entrepreneurial, Spirit Spontaneity, Ease of Adaptation, Ease of Learning, Ease of Communication and Expression, Ease Interpersonal Relationship, Ease of Working in a Group, Willpower Initiative, Leadership Profile, Extroverted, Persistence, Proactivity and Sociability.
-</li>
-<li>
-Training: Training
- Consultancy Training Instruction User Training 
-</li>
-<li>
-Projects: Project
- Presentation Project, Development, Project Management, Project Implementation and Web Projects
-</li>
-</ul>
-</p>
-
-<p align="left">
-  💼 Software: <strong>Eclipse, Visual Studio Code, Intellij, JBoss, Rational Rose, Jude UML.</strong>
-</p>
+* Qual tema você escolheu;
+* Quem é o usuário principal da solução;
+* Qual problema de vendas ou atendimento ela resolve;
+* Qual abordagem você usou: chatbot, copiloto, agente, simulador, análise de dados ou outra;
+* Quais informações foram usadas como base de conhecimento;
+* Um exemplo de conversa, resposta ou análise gerada;
+* Possíveis melhorias futuras.
 
 <p align="left">
   💌 For more information contact us: ⤵️
